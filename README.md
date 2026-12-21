@@ -1,10 +1,10 @@
-# HGTV Windows 下载与更新（仅发布物）
+# HGPC Windows 下载与更新（仅发布物）
 
-本仓库是 HGTV Windows 客户端的**公开下载与更新仓库**，只保存已构建的安装包、SHA-256 校验文件与更新清单，**不包含源代码**。
+本仓库是 HGPC Windows 客户端的**公开下载与更新仓库**，只保存已构建的安装包、SHA-256 校验文件与更新清单，**不包含源代码**。
 
-- 下载：在 Releases 中获取 `windows-vX.Y.Z`（附件 `HGTV-windows-flutter-x64-<版本>.zip` 与 `SHA256SUMS.txt`）
+- 下载：在 Releases 中获取 `windows-vX.Y.Z`（附件 `HGPC-windows-flutter-x64-<版本>.zip` 与 `SHA256SUMS.txt`）
 - 自动更新：客户端「设置 → 在线更新」自动请求本仓库的 `updates/latest.json`；GitHub 直连不通时使用 gh-proxy 等备用镜像
-- 清单直链：<https://raw.githubusercontent.com/daxian10010/HGTV-Windows-Releases/main/updates/latest.json>
+- 清单直链：<https://raw.githubusercontent.com/daxian10010/HGPC-Windows-Releases/main/updates/latest.json>
 
 ## 许可证与源码
 本项目基于 **GPL-3.0** 发布。本仓库不含源码；依据 GPL-3.0，任何获取本程序副本的人均有权向管理员索取对应版本的完整源码（包括本项目的全部修改和新增代码）。请通过管理员联系并提供版本号（tag），将以源码压缩包或私有源码仓库只读访问的方式免费提供。
