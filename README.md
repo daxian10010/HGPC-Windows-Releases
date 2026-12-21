@@ -6,7 +6,8 @@
 
 - 下载：在 Releases 中获取 `windows-vX.Y.Z`（附件 `HGPC-windows-flutter-x64-<版本>.zip` 与 `SHA256SUMS.txt`）
 - 自动更新：客户端「设置 → 在线更新」自动请求本仓库的 `updates/latest.json`；GitHub 直连不通时使用 gh-proxy 等备用镜像
-- 旧版升级：0.1.70 起程序/目录/更新器/仓库更名为 HGPC；0.1.69 及更早版本的自动更新不兼容新包结构，请手动下载一次 `HGPC-windows-flutter-x64-0.1.70.zip` 完整包；本地 `%APPDATA%\HGTV` 数据会自动迁移到 HGPC。
+- 0.1.71 修复 Windows 0.1.70 及更早版本在英文/中文目录均可能出现的 `0xc0000374`（`ntdll.dll` 堆损坏）崩溃（Flutter 3.50 Windows ANGLE/D3D11 多线程竞争，flutter#196618/#197238）；升级到包含完整 ANGLE 修复的 Flutter beta 3.52.0-0.2.pre，并移除中文路径启动拦截，中文目录可直接启动。
+- 旧版升级：0.1.70 起程序/目录/更新器/仓库更名为 HGPC；0.1.69 及更早版本的自动更新不兼容新包结构，请手动下载一次 `HGPC-windows-flutter-x64-0.1.71.zip` 完整包；本地 `%APPDATA%\HGTV` 数据会自动迁移到 HGPC。
 - 清单直链：<https://raw.githubusercontent.com/daxian10010/HGPC-Windows-Releases/main/updates/latest.json>
 
 ## 许可证与源码
