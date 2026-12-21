@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "tag": "windows-v0.1.62",
+  "name": "HGTV Windows 0.1.62 · 自动发布",
+  "asset": "HGTV-windows-flutter-x64-0.1.62.zip",
+  "sha256": "6e9b98d610fa0e12cbc64a2e4409a627da7ab38d44a76220ed75ae9ae5a36a1a",
+  "size": 71770854,
+  "publishedAt": "2026-12-20T18:29:25Z",
+  "mirrors": [
+    "https://gh-proxy.com/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.62/HGTV-windows-flutter-x64-0.1.62.zip",
+    "https://ghfast.top/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.62/HGTV-windows-flutter-x64-0.1.62.zip",
+    "https://ghproxy.net/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.62/HGTV-windows-flutter-x64-0.1.62.zip",
+    "https://github.moeyy.xyz/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.62/HGTV-windows-flutter-x64-0.1.62.zip",
+    "https://ghproxy.cc/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.62/HGTV-windows-flutter-x64-0.1.62.zip",
+    "https://gh.llkk.cc/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.62/HGTV-windows-flutter-x64-0.1.62.zip"
+  ]
+}
