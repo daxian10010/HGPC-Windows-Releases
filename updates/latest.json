@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "tag": "windows-v0.1.63",
-  "name": "HGTV Windows 0.1.63 · 自动发布",
-  "asset": "HGTV-windows-flutter-x64-0.1.63.zip",
-  "sha256": "aa5863c40fd6ab6c970e3ee79231c0b5186721710befee8c5438cd34d0f41dbd",
-  "size": 71771540,
-  "publishedAt": "2026-12-21T02:01:48Z",
+  "tag": "windows-v0.1.64",
+  "name": "HGTV Windows 0.1.64 · 自动发布",
+  "asset": "HGTV-windows-flutter-x64-0.1.64.zip",
+  "sha256": "5ff5de49084e1de1a61449804e666a99a0bad771b204cbc3bf9e07e23d02c340",
+  "size": 71973591,
+  "publishedAt": "2026-12-21T03:13:25Z",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.63/HGTV-windows-flutter-x64-0.1.63.zip",
-    "https://ghfast.top/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.63/HGTV-windows-flutter-x64-0.1.63.zip",
-    "https://ghproxy.net/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.63/HGTV-windows-flutter-x64-0.1.63.zip",
-    "https://github.moeyy.xyz/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.63/HGTV-windows-flutter-x64-0.1.63.zip",
-    "https://ghproxy.cc/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.63/HGTV-windows-flutter-x64-0.1.63.zip",
-    "https://gh.llkk.cc/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.63/HGTV-windows-flutter-x64-0.1.63.zip"
+    "https://gh-proxy.com/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.64/HGTV-windows-flutter-x64-0.1.64.zip",
+    "https://ghfast.top/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.64/HGTV-windows-flutter-x64-0.1.64.zip",
+    "https://ghproxy.net/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.64/HGTV-windows-flutter-x64-0.1.64.zip",
+    "https://github.moeyy.xyz/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.64/HGTV-windows-flutter-x64-0.1.64.zip",
+    "https://ghproxy.cc/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.64/HGTV-windows-flutter-x64-0.1.64.zip",
+    "https://gh.llkk.cc/https://github.com/daxian10010/HGTV-Windows-Releases/releases/download/windows-v0.1.64/HGTV-windows-flutter-x64-0.1.64.zip"
   ]
 }
