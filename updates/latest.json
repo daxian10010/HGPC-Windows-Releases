@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "tag": "windows-v0.1.75",
-  "name": "HGPC Windows 0.1.75 · 自动发布",
-  "asset": "HGPC-windows-flutter-x64-0.1.75.zip",
-  "sha256": "31e2c5a7bf6a0ec0ac740582e808aca461b472c8d1be3fdd88eb8d0273b32847",
-  "size": 72717491,
-  "publishedAt": "2026-12-23T13:36:04Z",
+  "tag": "windows-v0.1.76",
+  "name": "HGPC Windows 0.1.76 · 自动发布",
+  "asset": "HGPC-windows-flutter-x64-0.1.76.zip",
+  "sha256": "fc46bdf7c382d759603cfff8d5ee0d5e4de810c9c4ac9ddd262f03ac6f32d677",
+  "size": 72718625,
+  "publishedAt": "2026-12-23T14:35:44Z",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.75/HGPC-windows-flutter-x64-0.1.75.zip",
-    "https://ghfast.top/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.75/HGPC-windows-flutter-x64-0.1.75.zip",
-    "https://ghproxy.net/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.75/HGPC-windows-flutter-x64-0.1.75.zip",
-    "https://github.moeyy.xyz/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.75/HGPC-windows-flutter-x64-0.1.75.zip",
-    "https://ghproxy.cc/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.75/HGPC-windows-flutter-x64-0.1.75.zip",
-    "https://gh.llkk.cc/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.75/HGPC-windows-flutter-x64-0.1.75.zip"
+    "https://gh-proxy.com/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.76/HGPC-windows-flutter-x64-0.1.76.zip",
+    "https://ghfast.top/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.76/HGPC-windows-flutter-x64-0.1.76.zip",
+    "https://ghproxy.net/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.76/HGPC-windows-flutter-x64-0.1.76.zip",
+    "https://github.moeyy.xyz/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.76/HGPC-windows-flutter-x64-0.1.76.zip",
+    "https://ghproxy.cc/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.76/HGPC-windows-flutter-x64-0.1.76.zip",
+    "https://gh.llkk.cc/https://github.com/daxian10010/HGPC-Windows-Releases/releases/download/windows-v0.1.76/HGPC-windows-flutter-x64-0.1.76.zip"
   ]
 }
